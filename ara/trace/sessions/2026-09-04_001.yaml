@@ -1,0 +1,61 @@
+session:
+  id: "2026-09-04_001"
+  timestamp: "2026-09-04T17:00:00+09:00"
+  summary: "Completed issue #1 research map, validated Basic Pitch locally, published seven-project pipeline recommendations, and closed the GitHub map."
+
+events_logged:
+  - type: decision
+    id: N04
+    provenance: ai-suggested
+    summary: "Keep reduction, Guitar Fingering, and final Playable TAB review explicit."
+  - type: experiment
+    id: N03
+    provenance: ai-executed
+    summary: "Basic Pitch CPU succeeded; TensorFlow 2.15 GPU path saw CC 12.0 but lacked bundled kernels."
+  - type: dead_end
+    id: N05
+    provenance: ai-suggested
+    summary: "No verified open pretrained end-to-end Full Mix-to-Playable-TAB model was found."
+  - type: decision
+    id: N06
+    provenance: ai-suggested
+    summary: "Retained seven Core Projects and separated supporting deterministic tools."
+
+ai_actions:
+  - action: "Read issue #1 and child issues #2–#6 with GitHub CLI."
+    provenance: ai-executed
+    files_changed: []
+  - action: "Researched official repositories, weights, licenses, dependencies, output formats, and deployment constraints."
+    provenance: ai-executed
+    files_changed: ["docs/research/full-mix-to-fingerstyle-tab.md"]
+  - action: "Added Barely Playable TAB and Symbolic Event Stream to the domain glossary."
+    provenance: ai-executed
+    files_changed: ["CONTEXT.md"]
+  - action: "Ran Basic Pitch CPU and GPU-bound smoke tests on the local WSL2 RTX 5060 host."
+    provenance: ai-executed
+    files_changed: []
+  - action: "Commented on and closed child issues, updated and closed map #1, committed and pushed research."
+    provenance: ai-executed
+    files_changed: ["CONTEXT.md", "docs/research/full-mix-to-fingerstyle-tab.md"]
+
+claims_touched:
+  - id: C01
+    action: created
+    provenance: ai-suggested
+  - id: C02
+    action: created
+    provenance: ai-suggested
+  - id: C03
+    action: created
+    provenance: ai-suggested
+  - id: C04
+    action: created
+    provenance: ai-suggested
+
+open_threads:
+  - "Freeze and run the six-excerpt benchmark before selecting final model checkpoints."
+  - "Measure peak VRAM and end-to-end latency for MSST, Demucs, MT3-Infer, Guitar-Transcription, and CrispASR on the actual laptop."
+  - "Decide acceptable manual cleanup budget and licensing policy for non-commercial SheetSage assets."
+
+ai_suggestions_pending:
+  - "Use batch 1, serial model residency, short chunks, and an asset manifest as the default 8GB deployment policy."

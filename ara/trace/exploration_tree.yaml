@@ -1,0 +1,75 @@
+tree:
+  - id: N01
+    type: question
+    title: "Find a deployable Full-Mix-to-Fingerstyle-TAB pipeline"
+    provenance: user
+    timestamp: "2026-09-04T00:00:00+09:00"
+    description: >
+      Select 5–8 Core Projects and compose quality/friction pipelines for
+      local RTX 5060 Laptop 8GB inference while preserving the boundaries
+      between Transcription, arrangement, Guitar Fingering, and Playable TAB.
+    children:
+      - id: N02
+        type: experiment
+        title: "Review primary-source candidates and issue dependencies"
+        provenance: ai-executed
+        timestamp: "2026-09-04T00:00:00+09:00"
+        result: >
+          Seven candidates provide runnable material stages with obtainable
+          weights; deterministic notation/fingering tools do not meet the
+          Core Project definition.
+        evidence: [C01, C02]
+        children:
+          - id: N03
+            type: experiment
+            title: "Run Basic Pitch and inspect RTX 5060 runtime"
+            provenance: ai-executed
+            timestamp: "2026-09-04T16:52:06+09:00"
+            result: >
+              CPU inference succeeded in 16.69s after a setuptools<81 pin;
+              TensorFlow 2.15 saw CC 12.0 but lacked bundled compatible CUDA
+              kernels and was stopped during PTX JIT.
+            evidence: [C03, C04]
+            children:
+              - id: N04
+                type: decision
+                title: "Use a composed staged pipeline"
+                provenance: ai-suggested
+                timestamp: "2026-09-04T00:00:00+09:00"
+                choice: >
+                  Use separation and Transcription models as candidates, then
+                  perform explicit reduction, constrained fingering, and review.
+                alternatives:
+                  - "Treat raw MIDI or model fret argmax as finished Playable TAB"
+                evidence: "N02 showed no end-to-end arranger; N03 showed runtime-specific limits."
+                children:
+                  - id: N05
+                    type: dead_end
+                    title: "End-to-end Full Mix to Playable TAB model assumption"
+                    provenance: ai-suggested
+                    timestamp: "2026-09-04T00:00:00+09:00"
+                    hypothesis: "A single open pretrained project could cover separation, arrangement, fingering, and output."
+                    failure_mode: "Primary-source review found no validated project with all stages and practical inference."
+                    lesson: "Keep reduction and playability as explicit glue and human-review stages."
+                  - id: N06
+                    type: decision
+                    title: "Retain seven Core Projects"
+                    provenance: ai-suggested
+                    timestamp: "2026-09-04T00:00:00+09:00"
+                    choice: "MSST, Demucs, MT3-Infer, Basic Pitch, SheetSage-Infer, Guitar-Transcription, and CrispASR."
+                    alternatives:
+                      - "Retain paper-only/training-only projects or count notation libraries as Core Projects"
+                    evidence: "Weights, inference, licenses, outputs, and deployment constraints in the research artifact."
+      - id: N07
+        type: decision
+        title: "Publish highest-quality and lowest-friction compositions"
+        provenance: ai-executed
+        timestamp: "2026-09-04T00:00:00+09:00"
+        choice: >
+          Highest quality uses MSST/Demucs, MT3-Infer plus Basic Pitch,
+          Guitar-Transcription, deterministic reduction, constrained fingering,
+          and MusicXML/MIDI rendering. Lowest friction uses CrispASR or Demucs,
+          Basic Pitch, and tuttut/gtrsnipe-style mapping with review.
+        alternatives:
+          - "Promise fully automatic faithful TAB"
+        evidence: "docs/research/full-mix-to-fingerstyle-tab.md"

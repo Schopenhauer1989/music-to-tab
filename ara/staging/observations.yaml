@@ -1,0 +1,22 @@
+observations:
+  - id: O01
+    timestamp: "2026-09-04T16:52:06+09:00"
+    provenance: ai-executed
+    content: "Basic Pitch 0.4.0 generated MIDI from the official vocadito_10.wav sample after setuptools was pinned below 81."
+    context: "Isolated CPython 3.11 smoke environment on WSL2."
+    potential_type: experiment
+    promoted: true
+  - id: O02
+    timestamp: "2026-09-04T16:52:37+09:00"
+    provenance: ai-executed
+    content: "TensorFlow 2.15 detected the RTX 5060 CC 12.0 device but reported no compatible bundled CUDA kernels and began long PTX JIT."
+    context: "Basic Pitch GPU attempt; stopped before completed output."
+    potential_type: claim
+    promoted: true
+  - id: O03
+    timestamp: "2026-09-04T00:00:00+09:00"
+    provenance: ai-suggested
+    content: "A deterministic reduction and constrained Guitar Fingering stage remains necessary even when a model emits multi-instrument notes or string/fret scores."
+    context: "Candidate comparison for issue #1."
+    potential_type: claim
+    promoted: true
