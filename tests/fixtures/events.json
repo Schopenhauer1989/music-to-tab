@@ -1,0 +1,9 @@
+{
+  "events": [
+    {"start": 0.0, "end": 0.5, "pitch": 64, "role": "melody", "source": "vocal", "confidence": 0.92},
+    {"start": 0.0, "end": 0.5, "pitch": 52, "role": "harmony", "source": "piano", "confidence": 0.80},
+    {"start": 0.0, "end": 0.5, "pitch": 40, "role": "bass", "source": "bass", "confidence": 0.95},
+    {"start": 0.5, "end": 1.0, "pitch": 67, "role": "melody", "source": "vocal", "confidence": 0.90},
+    {"start": 0.5, "end": 1.0, "pitch": 55, "role": "bass", "source": "bass", "confidence": 0.90}
+  ]
+}
